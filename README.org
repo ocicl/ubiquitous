@@ -4,6 +4,6 @@ A library providing a universal application configuration mechanism.
 
 |---------+------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/ubiquitous.git |
-| commit  | f6af0c2                                        |
+| commit  | a03e87e                                        |
 | systems | ubiquitous ubiquitous-concurrent               |
 |---------+------------------------------------------------| 
